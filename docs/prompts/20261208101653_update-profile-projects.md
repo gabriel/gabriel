@@ -9,3 +9,11 @@
 ## Delegated monitor prompt
 
 > Monitor the open gabriel/gabriel PR from branch codex/gabriel/update-profile-projects through completion. Check GitHub status checks and mergeability. If checks fail because of this change, diagnose, fix, commit, and push the fix, then monitor the new head. If no checks are configured, verify that and report the PR's mergeability. Do not merge. Send the parent the final head SHA, check status, and any fixes.
+
+## Follow-up request
+
+> break out products (first), then libraries second from the projects table
+
+## Delegated monitor follow-up
+
+> Monitor the updated head of gabriel/gabriel PR #5. Verify GitHub checks and mergeability again. If checks fail because of this change, fix, commit, and push, then monitor the new head. Do not merge. Report the final head SHA, check status, and any fixes.
