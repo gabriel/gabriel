@@ -17,3 +17,11 @@
 ## Delegated monitor follow-up
 
 > Monitor the updated head of gabriel/gabriel PR #5. Verify GitHub checks and mergeability again. If checks fail because of this change, fix, commit, and push, then monitor the new head. Do not merge. Report the final head SHA, check status, and any fixes.
+
+## Heading follow-up request
+
+> Change to "Current Products" and "Recent Libraries"
+
+## Delegated heading update monitor
+
+> Monitor the heading update on gabriel/gabriel PR #5. Verify checks and mergeability on the latest head. If checks fail because of the change, fix, commit, push, and monitor the new head. Do not merge. Report the final head SHA, check status, and any fixes.

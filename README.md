@@ -6,7 +6,7 @@ Currently at [Instacart](https://github.com/instacart). Previously at [Keybase](
 
 ## Current work
 
-### Products
+### Current Products
 
 | Project | What it does | Created |
 | --- | --- | --- |
@@ -14,7 +14,7 @@ Currently at [Instacart](https://github.com/instacart). Previously at [Keybase](
 | [Fritz](https://github.com/rel-me/fritz) | Native macOS personal assistant with persistent conversations and a choice of local or remote models. Built with Swift and Rust. | `2026-09-21` |
 | [REL](https://rel.me) | Local browser-agent infrastructure with an open-source [CLI, MCP integration, and Rust client](https://github.com/gabriel/rel-tools). | `2026-08-07` |
 
-### Libraries
+### Recent Libraries
 
 | Project | What it does | Created |
 | --- | --- | --- |
