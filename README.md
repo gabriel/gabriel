@@ -8,6 +8,8 @@ Currently at [Instacart](https://github.com/instacart). Previously at [Keybase](
 
 | Project | What it does | Created |
 | --- | --- | --- |
+| [swift-toast](https://github.com/gabriel/swift-toast) | Liquid Glass toast notifications scoped to individual macOS windows in SwiftUI. | `2026-12-07` |
+| [swift-settings-ui](https://github.com/gabriel/swift-settings-ui) | SwiftUI components for native macOS Settings windows with sidebars and grouped forms. | `2026-12-06` |
 | [Schnaps](https://getschnaps.com) | Native macOS screen measurement: find dimensions, measure gaps, and pin measurements. Built entirely in Swift. [Source](https://github.com/gabriel/Schnaps). | `2026-10-28` |
 | [Fritz](https://github.com/rel-me/fritz) | Native macOS personal assistant with persistent conversations and a choice of local or remote models. Built with Swift and Rust. | `2026-09-21` |
 | [REL](https://rel.me) | Local browser-agent infrastructure with an open-source [CLI, MCP integration, and Rust client](https://github.com/gabriel/rel-tools). | `2026-08-07` |
@@ -15,7 +17,7 @@ Currently at [Instacart](https://github.com/instacart). Previously at [Keybase](
 | [swiftui-snapshot-testing](https://github.com/gabriel/swiftui-snapshot-testing) | Cross-platform snapshot testing for SwiftUI on iOS and macOS. | `2025-06-03` |
 | [swift-skills](https://github.com/gabriel/swift-skills) | Practical SwiftUI patterns and reusable guidance for coding agents. | `2025-06-20` |
 
-## Selected open source
+## Old projects
 
 The work below spans more than 15,000 GitHub stars across personal projects and teams I've helped build.
 
