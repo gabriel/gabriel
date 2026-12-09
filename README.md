@@ -20,6 +20,7 @@ Currently at [Instacart](https://github.com/instacart). Previously at [Keybase](
 | --- | --- | --- |
 | [swift-toast](https://github.com/gabriel/swift-toast) | Liquid Glass toast notifications scoped to individual macOS windows in SwiftUI. | `2026-12-07` |
 | [swift-settings-ui](https://github.com/gabriel/swift-settings-ui) | SwiftUI components for native macOS Settings windows with sidebars and grouped forms. | `2026-12-06` |
+| [swift-openui](https://github.com/gabriel/swift-openui/releases/tag/0.2.0) | Renders reactive OpenUI Lang interfaces using native SwiftUI and Swift Charts. | `2026-12-01` |
 | [swiftui-routes](https://github.com/gabriel/swiftui-routes) | Type-safe and URL-driven navigation for SwiftUI, including deep links and multi-package apps. | `2025-06-15` |
 | [swiftui-snapshot-testing](https://github.com/gabriel/swiftui-snapshot-testing) | Cross-platform snapshot testing for SwiftUI on iOS and macOS. | `2025-06-03` |
 | [swift-skills](https://github.com/gabriel/swift-skills) | Practical SwiftUI patterns and reusable guidance for coding agents. | `2025-06-20` |
