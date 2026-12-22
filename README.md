@@ -18,6 +18,7 @@ Currently at [Instacart](https://github.com/instacart). Previously at [Keybase](
 
 | Project | What it does | First commit |
 | --- | --- | --- |
+| [swift-forms-ui](https://github.com/gabriel/swift-forms-ui) | Reusable grouped SwiftUI forms for iPhone, iPad, and Mac. | `2026-12-18` |
 | [swift-toast](https://github.com/gabriel/swift-toast) | Liquid Glass toast notifications scoped to individual macOS windows in SwiftUI. | `2026-12-07` |
 | [swift-settings-ui](https://github.com/gabriel/swift-settings-ui) | SwiftUI components for native macOS Settings windows with sidebars and grouped forms. | `2026-12-05` |
 | [page-observation](https://github.com/gabriel/page-observation) | Rust library that turns structured snapshots of rendered web pages into Markdown summaries. | `2026-12-05` |
