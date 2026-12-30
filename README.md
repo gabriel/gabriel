@@ -24,8 +24,7 @@ Project names link to the source repositories.
 | --- | --- | --- | --- |
 | [Homebrew tap](https://github.com/gabriel/homebrew-tap) | Install SwiftDepot and Project Kit with Homebrew. | [README](https://github.com/gabriel/homebrew-tap/blob/main/README.md) | `2026-12-30` |
 | [SwiftDepot](https://github.com/gabriel/swift-depot) | Reuse Xcode and SwiftPM downloads across worktrees and CI jobs while keeping each build’s writable files separate. | [Releases](https://github.com/gabriel/swift-depot/releases/latest) · [README](https://github.com/gabriel/swift-depot/blob/main/README.md) | `2026-12-28` |
-| [Project Kit](https://github.com/gabriel/project-kit) | Generate a macOS, iOS, or shared SwiftUI app or a Rust CLI with tests, Git, and mise tasks. | [Releases](https://github.com/gabriel/project-kit/releases/latest) · [README](https://github.com/gabriel/project-kit/blob/main/README.md) | `2026-12-25` |
-| [macos-release](https://github.com/gabriel/macos-release) | Automate notarization, DMG creation, Sparkle updates, and publishing for Mac apps. | [README](https://github.com/gabriel/macos-release/blob/main/README.md) | `2026-12-25` |
+| [Project Kit](https://github.com/gabriel/project-kit) | Create SwiftUI apps and Rust CLIs, run tests, and automate signing, notarization, and releases for Mac apps. | [Releases](https://github.com/gabriel/project-kit/releases/latest) · [README](https://github.com/gabriel/project-kit/blob/main/README.md) | `2026-12-25` |
 | [swift-skills](https://github.com/gabriel/swift-skills) | Give coding agents reusable guidance on SwiftUI navigation, components, dependencies, and testing. | [Website](https://gabriel.github.io/swift-skills/) · [README](https://github.com/gabriel/swift-skills/blob/main/README.md) | `2025-06-19` |
 
 ### Libraries
