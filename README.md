@@ -8,26 +8,32 @@ Currently at [Instacart](https://github.com/instacart). Previously at [Keybase](
 
 Project names link to the source repositories.
 
-### Apps and model catalog
+### Apps
 
 | Project | What it does | Links | First commit |
 | --- | --- | --- | --- |
-| [Model Catalog](https://github.com/gabriel/model-catalog) | Compare local models by score, download size, and how well they fit your Mac’s memory. | [Website](https://hancho.app/catalog) · [README](https://github.com/gabriel/model-catalog/blob/main/README.md) | `2026-12-25` |
 | [Hancho](https://github.com/gabriel/hancho) | Run GGUF models on Apple silicon and share one loaded model between chat and a local API. | [Website](https://hancho.app) · [README](https://github.com/gabriel/hancho/blob/main/README.md) | `2026-12-24` |
 | [Schnaps](https://github.com/gabriel/Schnaps) | Measure dimensions and gaps on a Mac screen and pin measurements in place. | [Website](https://getschnaps.com) · [README](https://github.com/gabriel/Schnaps/blob/main/README.md) | `2026-10-28` |
 | [Fritz](https://github.com/gabriel/fritz) | Chat with local and remote models on your Mac and choose what the assistant remembers. | [Website](https://getfritz.app) · [README](https://github.com/gabriel/fritz/blob/main/README.md) | `2026-09-21` |
 | [REL](https://github.com/rel-me/rel-tools) | Control a Chromium browser on macOS through a CLI, MCP, or Rust and Ruby clients. | [Website](https://rel.me) · [README](https://github.com/rel-me/rel-tools/blob/main/README.md) | `2026-08-07` |
 
+### Catalog
+
+| Project | What it does | Links | First commit |
+| --- | --- | --- | --- |
+| [Model Catalog](https://github.com/gabriel/model-catalog) | Compare local models by score, download size, and how well they fit your Mac’s memory. | [Website](https://hancho.app/catalog) · [README](https://github.com/gabriel/model-catalog/blob/main/README.md) | `2026-12-25` |
+
 ### Developer tools
 
 | Project | What it does | Links | First commit |
 | --- | --- | --- | --- |
-| [Homebrew tap](https://github.com/gabriel/homebrew-tap) | Install SwiftDepot and Project Kit with Homebrew. | [README](https://github.com/gabriel/homebrew-tap/blob/main/README.md) | `2026-12-30` |
 | [SwiftDepot](https://github.com/gabriel/swift-depot) | Reuse Xcode and SwiftPM downloads across worktrees and CI jobs while keeping each build’s writable files separate. | [Releases](https://github.com/gabriel/swift-depot/releases/latest) · [README](https://github.com/gabriel/swift-depot/blob/main/README.md) | `2026-12-28` |
 | [Project Kit](https://github.com/gabriel/project-kit) | Create SwiftUI apps and Rust CLIs, run tests, and automate signing, notarization, and releases for Mac apps. | [Releases](https://github.com/gabriel/project-kit/releases/latest) · [README](https://github.com/gabriel/project-kit/blob/main/README.md) | `2026-12-25` |
 | [swift-skills](https://github.com/gabriel/swift-skills) | Give coding agents reusable guidance on SwiftUI navigation, components, dependencies, and testing. | [Website](https://gabriel.github.io/swift-skills/) · [README](https://github.com/gabriel/swift-skills/blob/main/README.md) | `2025-06-19` |
 
 ### Libraries
+
+#### Swift
 
 | Project | What it does | Links | First commit |
 | --- | --- | --- | --- |
@@ -35,10 +41,15 @@ Project names link to the source repositories.
 | [swift-forms-ui](https://github.com/gabriel/swift-forms-ui) | Build grouped SwiftUI forms for iPhone, iPad, and Mac. | [README](https://github.com/gabriel/swift-forms-ui/blob/main/README.md) | `2026-12-18` |
 | [swift-toast](https://github.com/gabriel/swift-toast) | Show Liquid Glass toast notifications in individual SwiftUI windows on macOS. | [README](https://github.com/gabriel/swift-toast/blob/main/README.md) | `2026-12-07` |
 | [swift-settings-ui](https://github.com/gabriel/swift-settings-ui) | Build native macOS Settings windows with sidebars and grouped forms. | [README](https://github.com/gabriel/swift-settings-ui/blob/main/README.md) | `2026-12-05` |
-| [page-observation](https://github.com/gabriel/page-observation) | Turn structured snapshots of rendered web pages into Markdown summaries in Rust. | [README](https://github.com/gabriel/page-observation/blob/main/README.md) | `2026-12-05` |
 | [swift-openui](https://github.com/gabriel/swift-openui) | Render reactive OpenUI Lang interfaces with SwiftUI and Swift Charts. | [README](https://github.com/gabriel/swift-openui/blob/main/README.md) | `2026-11-30` |
 | [swiftui-routes](https://github.com/gabriel/swiftui-routes) | Handle type-safe navigation and deep links across SwiftUI packages. | [Package](https://swiftpackageindex.com/gabriel/swiftui-routes) · [README](https://github.com/gabriel/swiftui-routes/blob/main/README.md) | `2025-06-15` |
 | [swiftui-snapshot-testing](https://github.com/gabriel/swiftui-snapshot-testing) | Run SwiftUI snapshot tests on iOS and macOS. | [Package](https://swiftpackageindex.com/gabriel/swiftui-snapshot-testing) · [README](https://github.com/gabriel/swiftui-snapshot-testing/blob/main/README.md) | `2025-06-03` |
+
+#### Rust
+
+| Project | What it does | Links | First commit |
+| --- | --- | --- | --- |
+| [page-observation](https://github.com/gabriel/page-observation) | Turn structured snapshots of rendered web pages into Markdown summaries in Rust. | [README](https://github.com/gabriel/page-observation/blob/main/README.md) | `2026-12-05` |
 
 ## Earlier work
 
